@@ -2,16 +2,11 @@
 <a href="https://try.github.io/levels/1/challenges/1" target="_blank">Git Interactive CLI Tutorial</a><br />
 <a href="http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1" target="_blank">Introduction to Github</a>
 
-
 ## Unit Testing
-[Catch Tutorial](https://github.com/philsquared/Catch/blob/master/docs/tutorial.md)
-
-[Google Test Documentation](https://code.google.com/p/googletest/wiki/Documentation)
-
-[QUnit Documentation](http://api.qunitjs.com/)
-
+<a href="https://github.com/philsquared/Catch/blob/master/docs/tutorial.md" target="_blank">Catch Tutorial</a><br />
+<a href="https://code.google.com/p/googletest/wiki/Documentation" target="_blank">Google Test Documentation</a><br />
+<a href="http://api.qunitjs.com/" target="_blank">QUnit Documentation</a>
 
 ## Websockets
-[Introduction to Websockets](https://www.websocket.org/aboutwebsocket.html)
-
-[Using Websockets](http://www.html5rocks.com/en/tutorials/websockets/basics/)
+<a href="https://www.websocket.org/aboutwebsocket.html" target="_blank">Introduction to Websockets</a><br />
+<a href="http://www.html5rocks.com/en/tutorials/websockets/basics/" target="_blank">Using Websockets</a>
