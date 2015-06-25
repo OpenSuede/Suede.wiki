@@ -1,4 +1,6 @@
 ## Git
+<a href="https://try.github.io/levels/1/challenges/1" target="_blank">Git Interactive CLI Tutorial</a>
+
 [Git Interactive CLI Tutorial](https://try.github.io/levels/1/challenges/1)
 
 [Introduction to Github](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
