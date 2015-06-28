@@ -15,10 +15,8 @@ The following are some steps demonstrating a simple method of setting up a perso
 * create a non-encrypted volume (we may want to experiment with encrypted in the future)
 * don't enable automatic updates
 * don't auto install any services
-* install ssh by entering sudo apt-get install openssh-server
-* reboot machine with sudo restart
-
-*Change the following file, but select your own addresses and settings that are appropriate for your home network.
+* install ssh by entering `sudo apt-get install openssh-server`
+* Change the following file, but select your own addresses and settings that are appropriate for your home network.
 in `/etc/network/interfaces` change 
 ```
 iface eth0 inet dhcp
@@ -31,6 +29,7 @@ iface eth0 inet static
     gateway 192.168.1.1
     dns-nameservers 192.168.1.1
 ```
+* finally reboot machine with `sudo reboot`
 
 When you setup the client config file, that it matches the static ip address chosen for the server. 
 
