@@ -31,3 +31,7 @@ iface eth0 inet static
     gateway 192.168.1.1
     dns-nameservers 192.168.1.1
 ```
+
+When you setup the client config file, that it matches the static ip address chosen for the server. 
+
+The server application needs to be started and it should then be listening for incoming requests.
