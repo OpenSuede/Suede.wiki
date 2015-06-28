@@ -1,4 +1,4 @@
-# Contributer DIY Dev Server
+# Contributor DIY Dev Server
 
 All contributors are encouraged to run their code against their own development server before submission. Contributors have multiple options in the way that they can set this up. Since the client code is javascript and html, one could simply run it from their local host computer. This will cause the client code to attempt a connection to a server. It is recommended that the server code be loaded onto a virtual machine for testing. The client code should contain a config file, this config file can be modified to point to the ip address of the virtual machine. If the config file is modified, please add that file to .gitignore ( [gitignore details](http://git-scm.com/docs/gitignore) ) file so your custom configuration does not get committed to to the repo.
 
@@ -31,4 +31,3 @@ iface eth0 inet static
     gateway 192.168.1.1
     dns-nameservers 192.168.1.1
 ```
-
