@@ -4,9 +4,12 @@ The following is a proposed outline of the features that are scheduled for inclu
 
 ### version 0.1-alpha
 **Client** (javascript)
+
 Make Websocket connection to server
 send heartbeat to server
+
 **Server** (c++)
+
 Accept incoming WebSocket Connections from client
 Monitor heartbeats of clients
 Maintain list of IP's of active connections.
@@ -15,11 +18,14 @@ if client list is too large, system must gracefully alert but stop accepting new
 
 ### version 0.2-alpha
 **Client** (javascript)
+
 Take inventory of client memory and report to server
 must be able to be deployed with additional developer procedures
 must accept RPC's for procedures included in deployment and return PID
 must report procedure status report upon completion or upon server request
+
 **Server** (c++)
+
 must take in client memory reports and maintain available resource list
 Ability to send RPC's to client and track active PID's
 Receive request RPC return value.
