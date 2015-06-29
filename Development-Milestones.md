@@ -1,6 +1,6 @@
 The following is a proposed outline of the features that are scheduled for inclusion in upcoming versions of suede.
 
-Proposed Milestones
+### Proposed Milestones
 
 version 0.1-alpha
 Client (javascript)
