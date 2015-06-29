@@ -2,7 +2,7 @@
 
 All contributors are encouraged to run their code against their own development server before submission. Contributors have multiple options in the way that they can set this up. Since the client code is javascript and html, one could simply run it from their local host computer. This will cause the client code to attempt a connection to a server. It is recommended that the server code be loaded onto a virtual machine for testing. The client code should contain a config file, this config file can be modified to point to the ip address of the virtual machine. If the config file is modified, please prevent your custom configuration from getting committed to the repo.  One way of doing this is by using `git update-index --assume-unchanged <file>`. This can always be undone using `git update-index --no-assume-unchanged <file>`
 
-### VM configuration
+## VM configuration
 The following are some steps demonstrating a simple method of setting up a personal virtual development server. Some of these choices are just my personal preference.
 * install oracle virtual box with default settings
 * download ubuntu 14 server iso from http://releases.ubuntu.com/14.04.2/ just make sure you get server not desktop. (You can either download 32 bit or 64 bit ubuntu server. 64 bit should work on most modern hardware unless you are running a pc that has a processor that does not support hardware visualization in which you should download the 32 bit version if you are unsure.)
@@ -34,3 +34,8 @@ iface eth0 inet static
 When you setup the client config file, that it matches the static ip address chosen for the server. 
 
 The server application needs to be started and it should then be listening for incoming requests.
+
+### Install Additional dependencies 
+We may use docker in future but for now we can install dependencies manually
+for establishing websocket connections we need to use the crypto suite from openssl
+```sudo apt-get install libssl-dev```
