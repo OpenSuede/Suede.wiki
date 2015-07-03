@@ -11,3 +11,11 @@
 <a href="https://www.websocket.org/aboutwebsocket.html" target="_blank">Introduction to Websockets</a><br />
 <a href="http://www.html5rocks.com/en/tutorials/websockets/basics/" target="_blank">Using Websockets</a><br />
 <a href="https://tools.ietf.org/html/rfc6455" target="_blank">Official Websocket Protocol Details</a>
+
+## WAMP (Web Application Messaging Protocol)
+<a href="https://github.com/tavendo/WAMP/blob/master/spec/basic.md" target="_blank">Introduction to the WAMP</a>
+<a href="http://autobahn.ws/js/" target="_blank">Autobahn JS for Client library</a>
+<a href="http://autobahn.ws/js/" target="_blank">Autobahn CPP for Server Library</a>
+<a href="http://autobahn.ws/js/" target="_blank">All WAMP implementations</a>
+<a href="http://crossbar.io/" target="_blank">Crossbar - implementation of WAMP router</a>
+<br />
