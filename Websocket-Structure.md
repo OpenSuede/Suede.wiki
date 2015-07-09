@@ -2,6 +2,8 @@
 
 Each websocket frame is split into a series of segments as follows:
 
+---
+
 ### Control Byte
 Contains information pertaining to websocket attributes
 
@@ -20,6 +22,8 @@ The next 3 bits are used to specify the use of extensions. As extensions require
 - 0x9: ping - this frame is a ping to an endpoint
 - 0xA: pong - this frame is a pong returned to the server
 
+---
+
 ### Payload Bytes
 
 #### MASK
@@ -34,6 +38,8 @@ The next 7 bits of the first payload byte hold the first segment of the payload 
 If the masking bit was set then, following the payload length, interpret the next four bytes as a payload mask. The mask is structured such that the i'th decoded bit can be found by XORing the associated i'th encoded bit with bit i mod 4 of the mask bytes. In other words:
 
     DECODED[i] = ENCODED[i] ^ MASK[i % 4];
+
+---
 
 ### Payload
 Contains the actual data of a length specified by the payload length bytes.
