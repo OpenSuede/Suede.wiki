@@ -46,4 +46,4 @@ Contains the actual data of a length specified by the payload length bytes.
 
 ---
 
-Information taken from: [Writing Websocket Servers]<https://developer.mozilla.org/en-US/docs/WebSockets/Writing_WebSocket_servers>
+Information taken from: <https://developer.mozilla.org/en-US/docs/WebSockets/Writing_WebSocket_servers>
