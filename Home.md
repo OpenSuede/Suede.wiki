@@ -1,2 +1,2 @@
 # SUEDE Dev Wiki
-This will be where we maintain our online code documentation for all aspects of the SUEDE project. This includes all repositories related to SUEDE. I have added a resources page which should be used for collecting all learning resources that are considered useful to the project. Please give it a look.
+This will be where we maintain our online code documentation for all aspects of the SUEDE project. This includes all repositories related to SUEDE so documentation for those repos should also be placed here as required (within their own separate pages).
