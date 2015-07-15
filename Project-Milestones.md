@@ -11,7 +11,7 @@ The following is a proposed outline of the features that are scheduled for inclu
 * Accept incoming WebSocket Connections from client
 * Monitor heartbeats of clients
 * Maintain list of IP's of active connections.
-* Must be able to track and maintain list for 1+ million connections
+* Must be able to track and maintain list for 10,000+ connections on a single server
 * if client list is too large, system must gracefully alert but stop accepting new requests
 
 ### version 0.2-alpha
