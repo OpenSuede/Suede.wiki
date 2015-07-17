@@ -5,7 +5,7 @@
 ## Unit Testing
 <a href="https://github.com/philsquared/Catch/blob/master/docs/tutorial.md" target="_blank">Catch Tutorial</a><br />
 <a href="https://code.google.com/p/googletest/wiki/Documentation" target="_blank">Google Test Documentation</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;-<a href="http://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/"> gtest for ubuntu: a quickstart guide</a>
+&nbsp;&nbsp;&nbsp;&nbsp;-<a href="http://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/"> gtest for ubuntu: a quickstart guide</a><br>
 <a href="http://api.qunitjs.com/" target="_blank">QUnit Documentation</a>
 
 
