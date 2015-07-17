@@ -5,9 +5,10 @@
 ## Unit Testing
 <a href="https://github.com/philsquared/Catch/blob/master/docs/tutorial.md" target="_blank">Catch Tutorial</a><br />
 <a href="https://code.google.com/p/googletest/wiki/Documentation" target="_blank">Google Test Documentation</a>
-<li> <a href="http://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/"> gtest for ubuntu: a quickstart guide
+<li> <a href="http://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/"> gtest for ubuntu: a quickstart guide</a>
+</li>
 <a href="http://api.qunitjs.com/" target="_blank">QUnit Documentation</a>
-</li><br />
+
 
 ## Websockets
 <a href="https://www.websocket.org/aboutwebsocket.html" target="_blank">Introduction to Websockets</a><br />
